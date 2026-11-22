@@ -1,0 +1,123 @@
+.site-footer {
+  width: min(1420px, calc(100% - 56px));
+  margin: 0 auto 40px;
+  position: relative;
+}
+
+/* Match the <main> content width at each breakpoint (see hero.css). */
+@media (min-width: 981px) {
+  .site-footer { width: min(1540px, calc(100% - 72px)); }
+}
+
+@media (max-width: 1399px) and (min-width: 1101px) {
+  .site-footer { width: min(1360px, calc(100% - 48px)); }
+}
+
+@media (max-width: 1100px) and (min-width: 981px) {
+  .site-footer { width: min(1180px, calc(100% - 36px)); }
+}
+
+@media (max-width: 980px) {
+  .site-footer { width: min(100% - 32px, 1180px); }
+}
+
+@media (max-width: 560px) {
+  .site-footer { width: min(100% - 24px, 1180px); }
+}
+
+.footer-panel {
+  position: relative;
+  padding: clamp(26px, 4vw, 46px);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg, 24px);
+  background:
+    linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.025)),
+    var(--panel);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.6fr repeat(3, 1fr);
+  gap: clamp(24px, 3vw, 42px);
+}
+
+.footer-brand strong {
+  display: block;
+  color: var(--text);
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.footer-brand p {
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.65;
+  max-width: 420px;
+}
+
+.footer-brand .footer-location {
+  margin-top: 14px;
+  color: var(--soft);
+  font-size: 14px;
+}
+
+.footer-col h3 {
+  color: var(--saffron);
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.footer-col ul {
+  list-style: none;
+  display: grid;
+  gap: 10px;
+}
+
+.footer-col a {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 15px;
+  transition: color 0.2s;
+}
+
+.footer-col a:hover,
+.footer-col a:focus-visible {
+  color: var(--saffron);
+}
+
+.footer-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 24px;
+  margin-top: clamp(26px, 3vw, 38px);
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  color: var(--soft);
+  font-size: 13px;
+}
+
+@media (max-width: 900px) {
+  .footer-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 560px) {
+  .site-footer {
+    margin-bottom: 24px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}

@@ -39,7 +39,7 @@
 
 .footer-grid {
   display: grid;
-  grid-template-columns: 1.6fr repeat(3, 1fr);
+  grid-template-columns: 2fr 1fr 1fr;
   gap: clamp(24px, 3vw, 42px);
 }
 
@@ -90,6 +90,12 @@
   color: var(--saffron);
 }
 
+.footer-bottom .footer-quiet-link {
+  color: inherit;
+  font: inherit;
+  text-decoration: none;
+}
+
 .footer-bottom {
   display: flex;
   flex-wrap: wrap;
@@ -104,7 +110,7 @@
 
 @media (max-width: 900px) {
   .footer-grid {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: 1fr 1fr;
   }
 
   .footer-brand {
